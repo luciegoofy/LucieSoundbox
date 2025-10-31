@@ -1,0 +1,15 @@
+{
+  "name": "Goofy SoundBox",
+  "short_name": "SoundBox",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffcc00",
+  "theme_color": "#ffcc00",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+<!-- index.html -->
+<!doctype html>
+<html>
+<head>
+<title>Goofy SoundBox 2009 Edition</title>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+<marquee direction="right">Cdt SK Cdt SK Cdt SK Cdt SK  💥</marquee>
+<h1>Sexe pour oreilles 🔊</h1>
+<div id="buttons"></div>
+<!--footer>© 2009 GoofySound Inc. - Design fait à la main sous Paint</footer> -->
+<button id="secretBtn">Secret (à lire en dernier) (important) (cdt)</button>
+
+<script>
+// Liste des sons personnalisables
+let sounds = [
+'sons/ahzebi.mp3',
+'sons/stoplai.mp3',
+'sons/msoner.mp3',
+'sons/nion.mp3',
+'sons/bep.mp3',
+'sons/klaxon.mp3',
+'sons/nyah.mp3',
+'sons/coca.mp3'
+];
+
+let noms = ['Ah Zebi', 'Stoplai', 'Monsieur Soner', 'Niiiooooonn', 'Bepp Beeeep', '*Klaxon*', 'Nyah', 'cocA', 'secret'];
+
+let container = document.getElementById('buttons');
+sounds.forEach((src, i) => {
+  let btn = document.createElement('div');
+  btn.className = 'button';
+  btn.innerHTML = noms[i]; // ← ici le texte du bouton
+  let audio = new Audio(src);
+  btn.onclick = () => {
+    audio.currentTime = 0;
+    audio.play();
+  };
+  container.appendChild(btn);
+});
+
+let secretAudio = new Audio('sons/secret.mp3');
+let secretBtn = document.getElementById('secretBtn');
+secretBtn.onclick = () => {
+  secretAudio.currentTime = 0;
+  secretAudio.play();
+};
+
+</script>
+</body>
+</html>

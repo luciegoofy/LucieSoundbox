@@ -1,0 +1,67 @@
+body {
+background: url("image/dancinggirl.gif"); /* vieux fond animé */
+font-family: 'Comic Sans MS', cursive;
+color: lime;
+text-align: center;
+
+}
+
+
+marquee {
+font-size: 30px;
+color: yellow;
+background: blue;
+padding: 10px;
+border: 3px ridge magenta;
+}
+
+h1 {
+text-shadow: -3px -3px 0 #f00,  
+              3px -3px 0 #f00,
+             -3px 3px 0 #f00,
+              3px 3px 0 #f00;
+}
+
+.button {
+display: inline-block;
+width: 150px;
+height: 150px;
+margin: 10px;
+background: linear-gradient(45deg, red, yellow);
+border: 5px outset cyan;
+border-radius: 25px;
+font-size: 20px;
+font-weight: bold;
+color: blue;
+box-shadow: 5px 5px 10px black;
+cursor: pointer;
+}
+
+
+.button:hover {
+background: linear-gradient(45deg, yellow, red);
+color: magenta;
+}
+
+
+footer {
+margin-top: 20px;
+color: white;
+background: purple;
+padding: 10px;
+border: 3px dashed yellow;
+}
+
+#secretBtn {
+  position: fixed;
+  bottom: 120px;
+  right: 120px;
+  background: pink;
+  color: black;
+  font-family: 'Comic Sans MS', cursive;
+  font-size: 18px;
+  padding: 10px 20px;
+  border: 3px solid red;
+  border-radius: 10px;
+  cursor: pointer;
+}
